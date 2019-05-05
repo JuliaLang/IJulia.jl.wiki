@@ -12,4 +12,4 @@ Obs.: WINPYDIR is the environment variable that points to Python's folder.
 
 Ex.: `..\WinPython-<VERSION>\python-<VERSION>`
 
-5. Run Jupyter Notebook from WinPython dir: `C:\WinPython-3670\Jupyter Notebook.exe`
+5. Run Jupyter Notebook from WinPython dir: `..\WinPython-<VERSION>\Jupyter Notebook.exe`
