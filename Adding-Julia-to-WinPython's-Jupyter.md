@@ -6,7 +6,7 @@
 
 4. Copy Julia kernel to jupyter kernels' directory:
 
-`XCOPY %userprofile%\AppData\Roaming\jupyter\kernels\julia-1.1  %WINPYDIR%\share\jupyter\kernels /E`
+`XCOPY %USERPROFILE%\AppData\Roaming\jupyter\kernels\julia-1.1  %WINPYDIR%\share\jupyter\kernels /E`
 
 Obs.: WINPYDIR is the environment variable that points to Python's folder. 
 
